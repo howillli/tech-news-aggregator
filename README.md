@@ -18,9 +18,13 @@
 
 适用于科技日报/周报，展示多领域全景。
 
+![双列分类视图](assets/image.png)
+
 ### 单列资讯流
 
 适用于单一主题深度聚合或精选资讯流。
+
+![单列资讯流](assets/phone_news_20260316.png)
 
 ## 安装
 
@@ -151,7 +155,8 @@ tech-news-aggregator/
 ├── references/
 │   └── api_reference.md         # API参考文档
 ├── assets/
-│   └── example_asset.txt        # 示例资源
+│   ├── image.png                # 双列分类视图示例
+│   └── phone_news_20260316.png  # 单列资讯流示例
 └── tech-news-aggregator.skill   # 打包的Skill文件
 ```
 
