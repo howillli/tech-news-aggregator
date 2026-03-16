@@ -1,0 +1,6 @@
+[skill]
+  skill_package = "tech-news-aggregator.skill"
+  name = "tech-news-aggregator"
+  description = "数码科技新闻聚合与可视化技能。当用户需要获取、整理、汇总最新数码科技新闻并生成可视化图片时使用。支持8大主题分类：人工智能(AI)、智能手机与移动设备、芯片与半导体、通信技术(5G/6G)、智能硬件与可穿戴、机器人与具身智能、量子科技、航天与新能源。"
+  project_name = "科技新闻聚合器"
+  project_description = "数码科技新闻聚合与信息图片渲染"
